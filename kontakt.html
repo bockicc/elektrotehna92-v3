@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kontaktirajte ER Elektrotehna 92 – Telefon: 037/442-580, Email: el_tehna@ptt.rs. Pošaljite upit ili zakažite termin za izlazak na teren u Kruševcu." />
+<title>Kontakt | ER Elektrotehna 92</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGACIJA -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-main">ER Elektrotehna 92</span>
+        <span class="logo-sub">Kruševac — od 1992. godine</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Početna</a>
+        <a href="usluge.html">Usluge</a>
+        <a href="standardi.html">Standardi</a>
+        <a href="saradnja.html">Saradnja</a>
+        <a href="kontakt.html" class="active nav-cta">Kontakt</a>
+      </div>
+      <button class="hamburger" aria-label="Otvori meni" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-menu" role="navigation" aria-label="Mobilna navigacija" id="mobile-menu">
+    <a href="index.html">Početna</a>
+    <a href="usluge.html">Usluge</a>
+    <a href="standardi.html">Standardi</a>
+    <a href="saradnja.html">Saradnja</a>
+    <a href="kontakt.html">Kontakt</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <span class="section-label">Stupimo u kontakt</span>
+      <h1>Kontaktirajte <span class="accent">nas</span></h1>
+      <p>Pozovite nas, pošaljite email ili ispunite formu ispod. Odgovaramo u roku od radnog dana — a u slučaju hitnog kvara, dostupni smo uvek.</p>
+    </div>
+  </div>
+
+<!-- ═══════════════════════════════════════════════════════
+        KONTAKT SEKCIJA
+   ════════════════════════════════════════════════════════ -->
+   <section class="section">
+     <div class="container">
+       <div class="contact-grid">
+
+<!-- LEVE INFORMACIJE -->
+          <div class="kontakt-info-card">
+            <h3 class="card-title">Kontakt podaci</h3>
+            
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div class="info-text">
+                <span>ADRESA</span>
+                <p>157 Cara Lazara, 37000 Kruševac</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div class="info-text">
+                <span>TELEFON</span>
+                <p>037/442-580</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">📱</div>
+              <div class="info-text">
+                <span>MOBILNI</span>
+                <p>063/760 5001</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div class="info-text">
+                <span>EMAIL</span>
+                <p>el_tehna@ptt.rs</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">🕒</div>
+              <div class="info-text">
+                <span>RADNO VREME</span>
+                <p>Pon - Pet: 07:00 - 16:00<br>Subota: 08:00 - 13:00<br><span class="hitne-izmena">Hitne intervencije: svakog dana</span></p>
+              </div>
+            </div>
+
+            <div class="card-map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1445.0446130891046!2d21.31634083238926!3d43.583857786746634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475687e241467415%3A0xf01aa2200fc8c406!2sER%20ELEKTROTEHNA%2092!5e0!3m2!1ssr!2srs!4v1780074027011!5m2!1ssr!2srs" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <!-- DESNO — FORMA -->
+          <div class="contact-form-wrap">
+            <h3>Pošaljite <span class="accent">upit</span></h3>
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ime">Ime i prezime <span style="color:var(--accent);">*</span></label>
+                  <input type="text" id="ime" name="ime" placeholder="Npr. Marko Marković" autocomplete="name" />
+                  <div class="error-msg">Unesite vaše ime i prezime.</div>
+                </div>
+                <div class="form-group">
+                  <label for="telefon">Telefon <span style="color:var(--accent);">*</span></label>
+                  <input type="tel" id="telefon" name="telefon" placeholder="Npr. 060 123 4567" autocomplete="tel" />
+                  <div class="error-msg">Unesite broj telefona.</div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email adresa <span style="color:var(--text-muted); font-weight:400;">(opciono)</span></label>
+                <input type="email" id="email" name="email" placeholder="vas@email.com" autocomplete="email" />
+                <div class="error-msg">Unesite ispravnu email adresu.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="vrsta">Vrsta upita</label>
+                <select id="vrsta" name="vrsta">
+                  <option value="">— Izaberite vrstu upita —</option>
+                  <option value="novo">Nova instalacija</option>
+                  <option value="rekonstrukcija">Rekonstrukcija / adaptacija</option>
+                  <option value="gromobar">Gromobar / uzemljenje</option>
+                  <option value="alarm">Alarmni ili sigurnosni sistem</option>
+                  <option value="servis">Servis / otklanjanje kvara</option>
+                  <option value="b2b">Poslovna saradnja (B2B)</option>
+                  <option value="hitno">Hitna intervencija</option>
+                  <option value="ostalo">Ostalo</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="objekat">Tip objekta</label>
+                <select id="objekat" name="objekat">
+                  <option value="">— Izaberite tip objekta —</option>
+                  <option value="kuca">Porodična kuća</option>
+                  <option value="stan">Stan / apartman</option>
+                  <option value="zgrada">Stambena zgrada</option>
+                  <option value="lokal">Poslovni lokal / kancelarija</option>
+                  <option value="industrijski">Industrijski / proizvodni objekat</option>
+                  <option value="javni">Javni objekat</option>
+                  <option value="ostalo">Ostalo</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="poruka">Opis vašeg zahteva <span style="color:var(--accent);">*</span></label>
+                <textarea id="poruka" name="poruka" placeholder="Opišite ukratko šta vam je potrebno — lokacija, obim radova, posebni zahtevi ili problem koji imate..."></textarea>
+                <div class="error-msg">Unesite tekst poruke.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary form-submit">
+                Pošalji upit →
+              </button>
+
+              <div id="formSuccess" class="form-success">
+                ✓ Vaša poruka je uspešno primljena! Kontaktiraćemo vas u najkraćem roku.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-main">ER Elektrotehna 92</div>
+          <div class="logo-sub">Kruševac</div>
+          <p>Profesionalne elektroinstalacije i najam dizalica. Pouzdanost, stručnost iamp; bezbednost od 1992. godine.</p>
+        </div>
+<div class="footer-col">
+          <h4>Prečice</h4>
+          <ul class="footer-nav">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="usluge.html">Usluge</a></li>
+            <li><a href="standardi.html">Standardi i propisi</a></li>
+            <li><a href="saradnja.html">Saradnja</a></li>
+            <li><a href="kontakt.html" class="active-link">Kontakt</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Radno vreme</h4>
+          <ul class="footer-schedule">
+            <li><span class="day">Pon – Pet</span><span class="time">07:00 – 16:00</span></li>
+            <li><span class="day">Subota</span><span class="time">08:00 – 13:00</span></li>
+            <li><span class="day">Nedelja</span><span class="time">Zatvoreno</span></li>
+            <li><span class="day">Hitne inter.</span><span class="time">Svakog dana</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <ul>
+            <li><a href="tel:037442580">📞 037/442-580</a></li>
+            <li><a href="mailto:el_tehna@ptt.rs">✉️ el_tehna@ptt.rs</a></li>
+            <li><a href="#">📍 Kruševac, Srbija</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2024 ER Elektrotehna 92, Kruševac. Sva prava zadržana.</p>
+        <div class="footer-legal">
+          <a href="#">Politika privatnosti</a>
+          <a href="#">Uslovi korišćenja</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
